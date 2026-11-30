@@ -23,21 +23,23 @@
 # Artur Miranda <artcamir12@gmail.com>, 2025.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2013-2026.
 # Luiggi R. Cardoso <luiggicardoso@outlook.com>, 2026.
+# Juliano de Souza Camargo <julianosc@pm.me>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-extensions-app\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-26 18:44+0200\n"
-"PO-Revision-Date: 2026-06-04 12:00-0300\n"
-"Last-Translator: Luiggi R. Cardoso <luiggicardoso@outlook.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-extensions-app/-/"
+"work_items\n"
+"POT-Creation-Date: 2026-06-29 12:37+0000\n"
+"PO-Revision-Date: 2026-11-30 11:47-0300\n"
+"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 50.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-Project-Style: gnome\n"
 "X-DL-Team: pt_BR\n"
 "X-DL-Module: gnome-extensions-app\n"
@@ -68,15 +70,15 @@ msgstr ""
 "Extensões do GNOME lida com a atualização, configuração e preferências das "
 "extensões, e também remove ou desabilita as extensões indesejadas."
 
-#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:73
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:72
 msgid "Main Window"
 msgstr "Janela principal"
 
-#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:77
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:76
 msgid "Available Updates"
 msgstr "Atualizações disponíveis"
 
-#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:81
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:80
 msgid "Search View"
 msgstr "Visualização da pesquisa"
 
@@ -84,7 +86,7 @@ msgstr "Visualização da pesquisa"
 msgid "Configure GNOME Shell Extensions"
 msgstr "Configure as extensões do GNOME Shell"
 
-#: js/extensionManager.js:241
+#: js/extensionManager.js:242
 #, javascript-format
 msgid ""
 "The installed version of this extension (%s) is incompatible with the "
@@ -93,7 +95,7 @@ msgstr ""
 "A versão instalada desta extensão (%s) é incompatível com a versão atual do "
 "GNOME (%s). A extensão foi desativada."
 
-#: js/extensionManager.js:242
+#: js/extensionManager.js:243
 #, javascript-format
 msgid ""
 "The installed version of this extension is incompatible with the current "
@@ -102,7 +104,7 @@ msgstr ""
 "A versão instalada desta extensão é incompatível com a versão atual do GNOME "
 "(%s). A extensão foi desativada."
 
-#: js/extensionManager.js:246
+#: js/extensionManager.js:247
 msgid ""
 "An error has occurred in this extension. This could cause issues elsewhere "
 "in the system. It is recommended to turn the extension off until the error "
@@ -113,21 +115,21 @@ msgstr ""
 "seja corrigido."
 
 #. translators: Details for an extension error
-#: js/extensionManager.js:252
+#: js/extensionManager.js:253
 msgid "Error details:"
 msgstr "Detalhes do erro:"
 
-#: js/extensionRow.js:86
+#: js/extensionRow.js:89
 #, javascript-format
 msgid "Version %s"
 msgstr "Versão %s"
 
-#: js/extensionsWindow.js:112
+#: js/extensionsWindow.js:114
 #, javascript-format
 msgid "Remove “%s”?"
 msgstr "Remover “%s”?"
 
-#: js/extensionsWindow.js:113
+#: js/extensionsWindow.js:115
 msgid ""
 "If you remove the extension, you need to return to download it if you want "
 "to enable it again"
@@ -135,15 +137,15 @@ msgstr ""
 "Se você remover a extensão, você precisa voltar a baixá-la se você quiser "
 "habilitá-la novamente"
 
-#: js/extensionsWindow.js:116
+#: js/extensionsWindow.js:118
 msgid "_Cancel"
 msgstr "_Cancelar"
 
-#: js/extensionsWindow.js:117
+#: js/extensionsWindow.js:119
 msgid "_Remove"
 msgstr "_Remover"
 
-#: js/extensionsWindow.js:157
+#: js/extensionsWindow.js:159
 msgid "translator-credits"
 msgstr ""
 "Og Maciel <ogmaciel@gnome.org>\n"
@@ -168,7 +170,7 @@ msgstr ""
 "Leônidas Araújo <leorusvellt@hotmail.com>\n"
 "Luiggi R. Cardoos <luiggicardoso@outlook.com>"
 
-#: js/extensionsWindow.js:202
+#: js/extensionsWindow.js:204
 #, javascript-format
 msgid "%d extension will be updated on next login."
 msgid_plural "%d extensions will be updated on next login."
@@ -188,7 +190,7 @@ msgid ""
 "A new version of this extension is ready and will be loaded on next login."
 msgstr ""
 "Uma nova versão desta extensão está pronta e será carregada no próximo "
-"início de seção."
+"início de sessão."
 
 #: data/ui/extension-row.ui:107
 msgid "Extension Details"

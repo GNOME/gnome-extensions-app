@@ -1,0 +1,270 @@
+# Azerbaijani translation for gnome-extensions-app.
+# Copyright (C) 2026 gnome-extensions-app's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-extensions-app package.
+# Nicat Xalid <nicat.m@pm.me>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-extensions-app main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-extensions-app/-/"
+"work_items\n"
+"POT-Creation-Date: 2026-06-29 12:37+0000\n"
+"PO-Revision-Date: 2026-12-22 12:57+0400\n"
+"Last-Translator: \n"
+"Language-Team: Azerbaijani <Azerbaijani>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:13
+#: data/org.gnome.Extensions.desktop.in.in:3 data/ui/extensions-window.ui:67
+msgid "Extensions"
+msgstr "Uzantılar"
+
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:14
+msgid "Manage your GNOME Extensions"
+msgstr "GNOME uzantılarınızı idarə edin"
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:28
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:30
+msgid "The GNOME Project"
+msgstr "GNOME layihəsi"
+
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:60
+msgid ""
+"GNOME Extensions handles updating extensions, configuring extension "
+"preferences and removing or disabling unwanted extensions."
+msgstr ""
+"GNOME Uzantılar uzantıların yenilənməsi, uzantı tərcihlərinin "
+"konfiqurasiyası və arzuolunmaz uzantıların yığışdırılması və ya deaktiv "
+"edilməsini təmin edir."
+
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:72
+msgid "Main Window"
+msgstr "Əsas pəncərə"
+
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:76
+msgid "Available Updates"
+msgstr "Mövcud yenilənmələr"
+
+#: data/metainfo/org.gnome.Extensions.metainfo.xml.in:80
+msgid "Search View"
+msgstr "Axtarış görünüşü"
+
+#: data/org.gnome.Extensions.desktop.in.in:6
+msgid "Configure GNOME Shell Extensions"
+msgstr "GNOME Shell Uzantılarını konfiqurasiya et"
+
+#: js/extensionManager.js:242
+#, javascript-format
+msgid ""
+"The installed version of this extension (%s) is incompatible with the "
+"current version of GNOME (%s). The extension has been disabled."
+msgstr ""
+"Bu uzantının quraşdırılmış versiyası (%s) hazırki GNOME versiyası (%s) ilə "
+"uyğun gəlmir. Uzantı deaktiv edildi."
+
+#: js/extensionManager.js:243
+#, javascript-format
+msgid ""
+"The installed version of this extension is incompatible with the current "
+"version of GNOME (%s). The extension has been disabled."
+msgstr ""
+"Bu uzantının quraşdırılmış versiyası GNOME-un hazırki versiyası ilə uyğun "
+"gəlmir (%s). Uzantı deaktiv edildi."
+
+#: js/extensionManager.js:247
+msgid ""
+"An error has occurred in this extension. This could cause issues elsewhere "
+"in the system. It is recommended to turn the extension off until the error "
+"is resolved."
+msgstr ""
+"Bu uzantıda xəta baş verdi. Bu, sistemdə problemlərə səbəb ola bilər. Xəta "
+"aradan qaldırılana qədər uzantını söndürmək tövsiyə olunur."
+
+#. translators: Details for an extension error
+#: js/extensionManager.js:253
+msgid "Error details:"
+msgstr "Xəta təfərrüatları:"
+
+#: js/extensionRow.js:89
+#, javascript-format
+msgid "Version %s"
+msgstr "Versiya %s"
+
+#: js/extensionsWindow.js:114
+#, javascript-format
+msgid "Remove “%s”?"
+msgstr "\"%s\" yığışdırılsın?"
+
+#: js/extensionsWindow.js:115
+msgid ""
+"If you remove the extension, you need to return to download it if you want "
+"to enable it again"
+msgstr ""
+"Əgər uzantını yığışdırsanız, onu yenidən aktiv etmək istəyirsinizsə, geri "
+"qayıdaraq endirməlisiniz"
+
+#: js/extensionsWindow.js:118
+msgid "_Cancel"
+msgstr "_İmtina"
+
+#: js/extensionsWindow.js:119
+msgid "_Remove"
+msgstr "_Yığışdır"
+
+#: js/extensionsWindow.js:159
+msgid "translator-credits"
+msgstr ""
+"translator-credits\n"
+"Nicat Xalid <nicat.m@pm.me>"
+
+#: js/extensionsWindow.js:204
+#, javascript-format
+msgid "%d extension will be updated on next login."
+msgid_plural "%d extensions will be updated on next login."
+msgstr[0] "Növbəti daxilolmada %d uzantı yenilənəcək."
+msgstr[1] "Növbəti daxilolmada %d uzantı yenilənəcək."
+
+#: data/ui/extension-row.ui:20
+msgid "Error Details"
+msgstr "Xəta təfərrüatları"
+
+#: data/ui/extension-row.ui:58
+msgid "Updates Details"
+msgstr "Yenilənmə təfərrüatları"
+
+#: data/ui/extension-row.ui:75
+msgid ""
+"A new version of this extension is ready and will be loaded on next login."
+msgstr "Bu uzantının yeni versiyası hazırdır və növbəti girişdə endiri."
+
+#: data/ui/extension-row.ui:107
+msgid "Extension Details"
+msgstr "Uzantı təfərrüatları"
+
+#: data/ui/extension-row.ui:195
+msgid "_Website"
+msgstr "_Vebsayt"
+
+#: data/ui/extension-row.ui:222
+msgid "_Settings"
+msgstr "_Ayarlar"
+
+#: data/ui/extension-row.ui:249
+msgid "_Remove…"
+msgstr "_Yığışdır…"
+
+#: data/ui/extensions-window.ui:16
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: data/ui/extensions-window.ui:20
+msgid "About Extensions"
+msgstr "Uzantılar haqqında"
+
+#: data/ui/extensions-window.ui:74
+msgid "Main Menu"
+msgstr "Əsas menyu"
+
+#: data/ui/extensions-window.ui:83
+msgid "Search"
+msgstr "Axtar"
+
+#: data/ui/extensions-window.ui:116
+msgid "Search extensions"
+msgstr "Uzantı axtar"
+
+#: data/ui/extensions-window.ui:133
+msgid "_Log Out…"
+msgstr "_Çıxış…"
+
+#: data/ui/extensions-window.ui:141
+msgid "_Extensions"
+msgstr "_Uzantılar"
+
+#: data/ui/extensions-window.ui:146
+msgid "More Information"
+msgstr "Daha çox məlumat"
+
+#: data/ui/extensions-window.ui:158
+msgid ""
+"Extensions can cause performance and stability issues. It is recommended to "
+"disable all extensions if you experience problems with your system."
+msgstr ""
+"Uzantılar performans və stabillik problemlərinə səbəb ola bilər. "
+"Sisteminizdə problem yaranarsa, bütün uzantıları deaktiv etmək tövsiyə "
+"olunur."
+
+#: data/ui/extensions-window.ui:185
+msgid "User Extensions"
+msgstr "İstifadəçi uzantıları"
+
+#: data/ui/extensions-window.ui:194
+msgid "System Extensions"
+msgstr "Sistem uzantıları"
+
+#: data/ui/extensions-window.ui:213
+msgid "Search Results"
+msgstr "Axtarış nəticələri"
+
+#: data/ui/extensions-window.ui:227
+msgid "No Results Found"
+msgstr "Nəticə tapılmadı"
+
+#: data/ui/extensions-window.ui:228
+msgid "Try a different search"
+msgstr "Fərqli axtarış yoxla"
+
+#: data/ui/extensions-window.ui:239
+msgid "No Installed Extensions"
+msgstr "Quraşdırılmış uzantı yoxdur"
+
+#: data/ui/extensions-window.ui:240
+msgid ""
+"To find and add extensions, visit <a href=\"https://"
+"extensions.gnome.org\">extensions.gnome.org</a>."
+msgstr ""
+"Uzantı tapmaq və əlavə etmək üçün <a href=\"https://"
+"extensions.gnome.org\">extensions.gnome.org</a> ünvanına baş çəkin."
+
+#: data/ui/extensions-window.ui:250
+msgid "Something’s gone wrong"
+msgstr "Nəsə düz getmədi"
+
+#: data/ui/extensions-window.ui:251
+msgid ""
+"We’re very sorry, but it was not possible to get the list of installed "
+"extensions. Make sure you are logged into GNOME and try again."
+msgstr ""
+"Çox təəssüf ki, quraşdırılmış uzantıların siyahısını əldə etmək mümkün "
+"olmadı. GNOME-a daxil olduğunuza əmin olun və yenidən cəhd edin."
+
+#: data/ui/shortcuts-dialog.ui:13
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ümumi"
+
+#: data/ui/shortcuts-dialog.ui:16
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Menyunu aç"
+
+#: data/ui/shortcuts-dialog.ui:22
+msgctxt "shortcut window"
+msgid "Toggle Search"
+msgstr "Axtarışı aç-bağla"
+
+#: data/ui/shortcuts-dialog.ui:28
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Qısayolları göstər"
+
+#: data/ui/shortcuts-dialog.ui:34
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çıx"
